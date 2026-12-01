@@ -12,10 +12,10 @@
     "dist": "node build.mjs && electron-builder --win --x64"
   },
   "devDependencies": {
-    "electron": "45.2.3",
+    "electron": "45.5.0",
     "electron-builder": "26.18.0",
     "esbuild": "0.28.2",
-    "playwright-core": "1.65.0"
+    "playwright-core": "1.65.1"
   },
   "build": {
     "appId": "online.feian.mixia",
