@@ -13,15 +13,15 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@noble/curves": "1.9.7",
-    "@noble/hashes": "1.8.0",
+    "@noble/curves": "1.9.8",
+    "@noble/hashes": "1.8.2",
     "@scure/bip39": "1.6.0",
-    "libsodium-wrappers-sumo": "0.8.4"
+    "libsodium-wrappers-sumo": "0.9.0"
   },
   "devDependencies": {
     "@types/libsodium-wrappers-sumo": "0.8.2",
-    "@types/node": "24.19.2",
-    "typescript": "7.0.2",
-    "vitest": "5.1.0"
+    "@types/node": "24.19.5",
+    "typescript": "7.1.2",
+    "vitest": "5.1.2"
   }
 }
